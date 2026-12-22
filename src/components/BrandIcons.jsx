@@ -6,6 +6,14 @@ export function GithubIcon(props) {
   );
 }
 
+export function GitLabIcon(props) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
+      <path d="m12 22.5 4.4-13.5H7.6L12 22.5Zm-4.4-13.5H1.4L12 22.5 7.6 9Zm-6.2 0L.2 12.6c-.1.4 0 .9.3 1.2L12 22.5 1.4 9Zm0 0 2.7-8.2c.2-.6 1-.6 1.2 0L8 9H1.4Zm14.4 0h6.8L12 22.5 15.8 9Zm6.8 0 1.2 3.6c.1.4 0 .9-.3 1.2L12 22.5 22.6 9Zm0 0-2.7-8.2c-.2-.6-1-.6-1.2 0L16 9h6.6Z" />
+    </svg>
+  );
+}
+
 export function LinkedinIcon(props) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" {...props}>

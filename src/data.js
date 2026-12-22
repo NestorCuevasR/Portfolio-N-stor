@@ -1,6 +1,6 @@
 
 import { Mail } from "lucide-react";
-import { GithubIcon, LinkedinIcon } from "./components/BrandIcons";
+import { GithubIcon, LinkedinIcon, GitLabIcon } from "./components/BrandIcons";
 
 
 export const PERFIL = {
@@ -16,7 +16,8 @@ export const NAV_ITEMS = [
 ];
 
 export const SOCIAL_LINKS = [
-  { name: "GitHub", href: "https://gitlab.com/cuevasnestor06", icon: GithubIcon },
+  { name: "GitHub", href: "https://github.com/NestorCuevasR", icon: GithubIcon },
+  { name: "GitLab", href: "https://gitlab.com/cuevasnestor06", icon: GitLabIcon },
   { name: "LinkedIn", href: "https://www.linkedin.com/in/n%C3%A9stor-cuevas-536853342/", icon: LinkedinIcon },
   { name: "Email", href: "mailto:cuevasnestor06@gmail.com", icon: Mail },
 ];
